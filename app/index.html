@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Real Black Friday Deals, Checked Today</title>
+<meta name="description" content="A Black Friday and Cyber Monday deal finder with 35 real deals, each checked at its store on 27 November 2026, with sale price, usual price, discount and an honest verdict.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="beacon" aria-hidden="true">&#9679;</span>
+    <div>
+      <h1>Bargain Beacon</h1>
+      <p class="tagline">Real Black Friday deals, checked at the store — not the crossed-out price.</p>
+    </div>
+  </div>
+  <div class="checked-banner" id="checkedBanner">All 35 prices read from store pages and deal sources on Fri 27 Nov 2026, 11:00 UTC.</div>
+</header>
+
+<section class="stats" id="statsBar" aria-label="Deal summary">
+  <div class="stat"><strong id="statCount">35</strong><span>deals checked</span></div>
+  <div class="stat"><strong id="statAvg">—</strong><span>average discount</span></div>
+  <div class="stat"><strong id="statBest">—</strong><span>deepest cut</span></div>
+  <div class="stat"><strong id="statNewLow">—</strong><span>record lows</span></div>
+</section>
+
+<section class="controls" aria-label="Search and filter deals">
+  <label class="search-box">
+    <span class="visually-hidden">Search deals</span>
+    <input id="searchInput" type="search" placeholder="Search a product, brand or store…" autocomplete="off">
+  </label>
+  <div class="filter-row">
+    <label>Category
+      <select id="categorySelect">
+        <option value="">All categories</option>
+      </select>
+    </label>
+    <label>Store
+      <select id="storeSelect">
+        <option value="">All stores</option>
+      </select>
+    </label>
+    <label>Discount
+      <select id="discountSelect">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Sort
+      <select id="sortSelect">
+        <option value="discount">Biggest discount first</option>
+        <option value="saving">Biggest saving ($) first</option>
+        <option value="price-asc">Price: low to high</option>
+        <option value="price-desc">Price: high to low</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </label>
+  </div>
+  <div class="chips" id="categoryChips" aria-label="Quick category filters"></div>
+  <p class="result-line" id="resultLine" aria-live="polite"></p>
+</section>
+
+<main id="dealGrid" class="grid" aria-label="Deals"></main>
+
+<section id="dealDetail" class="detail" hidden aria-label="Deal detail"></section>
+
+<section class="how">
+  <h2>How to read a deal here</h2>
+  <ul>
+    <li><strong>NEW LOW</strong> — the lowest price a named source has ever recorded for it.</li>
+    <li><strong>REAL DEAL</strong> — a deep cut (40%+) off the usual price, backed by the store's own sale.</li>
+    <li><strong>STRONG PRICE</strong> — 25–39% off, a genuinely good price for a good product.</li>
+    <li><strong>SOLID SAVING</strong> — 15–24% off, worth it if you were buying anyway.</li>
+    <li><strong>ROUTINE SALE</strong> — under 15% off: a small cut, not a reason to rush.</li>
+  </ul>
+  <p>Every deal shows the store, the sale price, the usual price, the discount, the time it was checked and the source that showed the price. Prices move — check the store link before you buy. “Usual price” is the store's list price or the price the source quoted before the sale; where a store only published the saving, the “was” price is sale price plus that saving.</p>
+</section>
+
+<footer>
+  <p>Bargain Beacon — an independent deal finder. Not affiliated with Amazon, Best Buy, Walmart, Target, Costco, Newegg or any store named here. Store names and product names belong to their owners. Deals checked 27 November 2026, 11:00 UTC (18:00 WIB).</p>
+  <p><a href="#/">All deals</a> · Prices in US dollars · Black Friday 27 Nov – Cyber Monday 30 Nov 2026</p>
+</footer>
+</body>
+</html>
